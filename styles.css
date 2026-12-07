@@ -280,9 +280,10 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; }
 .social a:hover { background: var(--coral); }
 .social svg { width: 18px; height: 18px; }
 .footer__bottom { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; margin-top: 60px; padding-top: 26px; border-top: 1px solid var(--line-light); font-size: .86rem; }
-.credit { display: inline-flex; align-items: center; gap: 8px; opacity: .8; transition: opacity .2s; }
+.credit { display: inline-flex; align-items: center; gap: 6px; line-height: 1; font-size: .95rem; opacity: .85; transition: opacity .2s; }
 .credit:hover { opacity: 1; }
-.credit img { height: 30px; width: auto; border-radius: 7px; }
+.credit img { display: block; height: 40px; width: 40px; object-fit: contain; margin: -6px -2px; }
+.credit span { display: inline-flex; align-items: center; gap: 4px; }
 .credit strong { color: #fff; font-weight: 700; }
 
 /* ===== WhatsApp e barra do celular ===== */
