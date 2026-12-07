@@ -282,7 +282,7 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; }
 .footer__bottom { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; margin-top: 60px; padding-top: 26px; border-top: 1px solid var(--line-light); font-size: .86rem; }
 .credit { display: inline-flex; align-items: center; gap: 8px; opacity: .8; transition: opacity .2s; }
 .credit:hover { opacity: 1; }
-.credit img { height: 22px; width: auto; border-radius: 6px; }
+.credit img { height: 30px; width: auto; border-radius: 7px; }
 .credit strong { color: #fff; font-weight: 700; }
 
 /* ===== WhatsApp e barra do celular ===== */
