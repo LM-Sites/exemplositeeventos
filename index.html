@@ -4,36 +4,45 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Prime Staff Eventos | Equipe completa para o seu evento</title>
-  <meta name="description" content="Carregadores, limpeza, segurança, garçons, recepção, bartenders e produção. Staff completo para shows, casamentos, festas e eventos corporativos.">
-  <meta name="theme-color" content="#0B0B0F">
+  <meta name="description" content="Carregadores, limpeza, segurança, garçons, recepção, bartenders, produção e copeiras. Staff completo para shows, casamentos, festas e eventos corporativos.">
+  <meta name="theme-color" content="#0F172A">
   <meta property="og:title" content="Prime Staff Eventos | Equipe completa para o seu evento">
-  <meta property="og:description" content="Carregadores, limpeza, segurança, garçons e muito mais. Peça seu orçamento pelo WhatsApp.">
+  <meta property="og:description" content="Carregadores, limpeza, segurança, garçons e muito mais. Monte sua equipe e peça orçamento pelo WhatsApp.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230B0B0F'/><text x='50%' y='58%' text-anchor='middle' font-family='Arial' font-weight='700' font-size='34' fill='%23F5B942'>P</text></svg>">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1200&q=70">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%23FF5A36'/><text x='50%' y='62%' text-anchor='middle' font-family='Arial' font-weight='800' font-size='34' fill='white'>P</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip" href="#sobre">Pular para o conteúdo</a>
-  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- BARRA DE AVISO -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p><span class="dot"></span> Orçamentos respondidos em até 1 hora pelo WhatsApp</p>
+      <a href="#" class="js-whatsapp">(11) 90000-0000 →</a>
+    </div>
+  </div>
 
   <!-- HEADER -->
   <header class="header" id="header">
     <div class="container header__inner">
       <a href="#topo" class="logo" aria-label="Prime Staff Eventos - início">
         <span class="logo__mark">P</span>
-        <span class="logo__text">Prime <strong>Staff</strong><small>Eventos</small></span>
+        <span class="logo__text">Prime Staff<small>Eventos</small></span>
       </a>
       <nav class="nav" id="nav" aria-label="Menu principal">
-        <a href="#sobre">Sobre</a>
         <a href="#servicos">Serviços</a>
-        <a href="#como-funciona">Como Funciona</a>
-        <a href="#galeria">Galeria</a>
+        <a href="#eventos">Eventos</a>
+        <a href="#pacotes">Pacotes</a>
+        <a href="#como-funciona">Como funciona</a>
         <a href="#faq">Dúvidas</a>
-        <a href="#orcamento" class="btn btn--sm">Orçamento</a>
+        <a href="#orcamento" class="btn btn--sm">Montar equipe</a>
       </nav>
       <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
         <span></span><span></span><span></span>
@@ -44,253 +53,372 @@
   <main id="topo">
     <!-- HERO -->
     <section class="hero">
-      <div class="hero__bg" aria-hidden="true"></div>
-      <div class="container hero__content">
-        <p class="kicker reveal">Prestadores de serviço para eventos</p>
-        <h1 class="hero__title reveal">A equipe certa<br>para o seu <span>evento</span>.</h1>
-        <p class="hero__sub reveal">Carregadores, limpeza, segurança, garçons, recepção e muito mais. Um só contato para montar todo o staff do seu evento.</p>
-        <div class="hero__ctas reveal">
-          <a href="#orcamento" class="btn">Solicitar Orçamento</a>
-          <a href="#servicos" class="btn btn--ghost">Ver Serviços</a>
-        </div>
-        <ul class="hero__stats reveal">
-          <li><strong data-count="500">0</strong><span>+ eventos atendidos</span></li>
-          <li><strong data-count="300">0</strong><span>+ profissionais</span></li>
-          <li><strong data-count="24">0</strong><span>h de resposta</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- TICKER -->
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker__track">
-        <span>Carregadores</span><span>Limpeza</span><span>Segurança</span><span>Garçons</span><span>Recepção</span><span>Bartenders</span><span>Produção</span><span>Copeiras</span>
-        <span>Carregadores</span><span>Limpeza</span><span>Segurança</span><span>Garçons</span><span>Recepção</span><span>Bartenders</span><span>Produção</span><span>Copeiras</span>
-      </div>
-    </div>
-
-    <!-- SOBRE -->
-    <section class="section" id="sobre">
-      <div class="container about">
-        <div class="about__text reveal">
-          <p class="kicker">Sobre nós</p>
-          <h2 class="title">Excelência em cada detalhe.</h2>
-          <p>A <strong>Prime Staff Eventos</strong> fornece profissionais qualificados para shows, casamentos, festas, formaturas, feiras e eventos corporativos. Do primeiro caminhão descarregado até o último salão limpo, cuidamos de toda a equipe de apoio.</p>
-          <p>Você conta o que precisa e nós montamos o time ideal: uniformizado, pontual e treinado para representar bem o seu evento.</p>
-          <ul class="pillars">
-            <li><span>01</span>Profissionalismo</li>
-            <li><span>02</span>Agilidade</li>
-            <li><span>03</span>Confiança</li>
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <span class="pill reveal"><span class="pill__dot"></span>Staff para eventos de todos os tamanhos</span>
+          <h1 class="reveal">Toda a equipe do seu evento, <em>em um só lugar.</em></h1>
+          <p class="hero__sub reveal">Carregadores, limpeza, segurança, garçons, recepção, bartenders e muito mais. Você diz o que precisa, a gente monta o time e cuida de tudo no dia.</p>
+          <div class="hero__ctas reveal">
+            <a href="#orcamento" class="btn">Montar minha equipe
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="#" class="btn btn--outline js-whatsapp">
+              <svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-4-1z"/></svg>Falar no WhatsApp</a>
+          </div>
+          <ul class="hero__stats reveal">
+            <li><strong><span data-count="500">0</span>+</strong>eventos atendidos</li>
+            <li><strong><span data-count="300">0</span>+</strong>profissionais</li>
+            <li><strong><span data-count="8">0</span></strong>tipos de serviço</li>
           </ul>
         </div>
-        <div class="about__card reveal">
-          <p class="about__big">100%</p>
-          <p class="about__label">Equipe completa em um só lugar</p>
-          <div class="tags">
-            <span>Shows</span><span>Casamentos</span><span>Corporativos</span><span>Festas</span><span>Formaturas</span><span>Feiras</span><span>Congressos</span><span>Festivais</span>
+
+        <div class="hero__media reveal">
+          <div class="photo hero__img hero__img--main">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=900&q=70" alt="Público em frente a um palco iluminado" fetchpriority="high">
+          </div>
+          <div class="photo hero__img hero__img--small">
+            <img src="https://images.unsplash.com/photo-1719573019827-d06944a0c2be?auto=format&fit=crop&w=600&q=70" alt="Garçom de smoking carregando bandeja">
+          </div>
+          <div class="float-card float-card--a">
+            <span class="float-card__icon">✓</span>
+            <div><strong>Equipe confirmada</strong><small>12 profissionais · Sábado</small></div>
+          </div>
+          <div class="float-card float-card--b">
+            <span class="float-card__icon float-card__icon--teal">★</span>
+            <div><strong>Uniformizados</strong><small>e com supervisor no local</small></div>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- FAIXA DE TIPOS DE EVENTO -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Shows</span><span>Casamentos</span><span>Corporativos</span><span>Festas</span><span>Formaturas</span><span>Feiras</span><span>Congressos</span><span>Festivais</span>
+        <span>Shows</span><span>Casamentos</span><span>Corporativos</span><span>Festas</span><span>Formaturas</span><span>Feiras</span><span>Congressos</span><span>Festivais</span>
+      </div>
+    </div>
+
     <!-- SERVIÇOS -->
-    <section class="section section--alt" id="servicos">
+    <section class="section" id="servicos">
+      <span id="conteudo"></span>
       <div class="container">
-        <div class="section__head reveal">
-          <p class="kicker">Nossos serviços</p>
-          <h2 class="title">Um profissional para cada momento.</h2>
-          <p class="section__lead">Contrate um serviço ou monte a equipe completa. Você escolhe.</p>
+        <div class="section__head section__head--split reveal">
+          <div>
+            <p class="eyebrow">Nossos serviços</p>
+            <h2>Um profissional para cada função.</h2>
+          </div>
+          <p>Contrate um serviço só ou monte a equipe completa. Todos os profissionais vão uniformizados, treinados e com um supervisor responsável.</p>
         </div>
+
         <div class="services">
           <article class="service reveal">
-            <div class="service__icon"><svg viewBox="0 0 24 24"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
-            <h3>Carregadores</h3>
-            <p>Carga e descarga, montagem e desmontagem de estruturas, palco e mobiliário.</p>
+            <div class="photo service__img"><img loading="lazy" src="https://images.unsplash.com/photo-1576514129883-2f1d47a65da6?auto=format&fit=crop&w=700&q=70" alt="Palco com estrutura de luzes"></div>
+            <div class="service__body">
+              <span class="service__tag">Logística</span>
+              <h3>Carregadores</h3>
+              <p>Carga e descarga, montagem e desmontagem de palco, estruturas e mobiliário.</p>
+            </div>
           </article>
           <article class="service reveal">
-            <div class="service__icon"><svg viewBox="0 0 24 24"><path d="M12 2v8M8 10h8l1 12H7z"/><path d="M9 15h6"/></svg></div>
-            <h3>Limpeza</h3>
-            <p>Limpeza antes, durante e depois do evento, com banheiros e áreas comuns sempre em ordem.</p>
+            <div class="photo service__img"><img loading="lazy" src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=700&q=70" alt="Profissional de limpeza limpando vidro"></div>
+            <div class="service__body">
+              <span class="service__tag">Apoio</span>
+              <h3>Limpeza</h3>
+              <p>Antes, durante e depois do evento, com banheiros e áreas comuns sempre em ordem.</p>
+            </div>
           </article>
           <article class="service reveal">
-            <div class="service__icon"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
-            <h3>Segurança</h3>
-            <p>Controle de acesso, portaria e segurança patrimonial com profissionais treinados.</p>
+            <div class="photo service__img"><img loading="lazy" src="https://images.unsplash.com/photo-1485230405346-71acb9518d9c?auto=format&fit=crop&w=700&q=70" alt="Segurança em pé no salão"></div>
+            <div class="service__body">
+              <span class="service__tag">Proteção</span>
+              <h3>Segurança</h3>
+              <p>Controle de acesso, portaria e segurança patrimonial com equipe treinada.</p>
+            </div>
           </article>
           <article class="service reveal">
-            <div class="service__icon"><svg viewBox="0 0 24 24"><path d="M3 16h18M5 16a7 7 0 0114 0"/><path d="M12 6v3M2 20h20"/></svg></div>
-            <h3>Garçons</h3>
-            <p>Serviço de salão, volante e buffet com postura, agilidade e boa apresentação.</p>
+            <div class="photo service__img"><img loading="lazy" src="https://images.unsplash.com/photo-1671588623593-6f80c45ed94f?auto=format&fit=crop&w=700&q=70" alt="Garçom arrumando taças na mesa"></div>
+            <div class="service__body">
+              <span class="service__tag">Atendimento</span>
+              <h3>Garçons</h3>
+              <p>Serviço de salão, volante e buffet com postura, agilidade e boa apresentação.</p>
+            </div>
           </article>
           <article class="service reveal">
-            <div class="service__icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg></div>
-            <h3>Recepção</h3>
-            <p>Recepcionistas e hostess para credenciamento, lista de convidados e orientação.</p>
+            <div class="photo service__img"><img loading="lazy" src="https://images.unsplash.com/photo-1768508947825-0a63f7c46a2b?auto=format&fit=crop&w=700&q=70" alt="Recepcionista sorrindo em evento formal"></div>
+            <div class="service__body">
+              <span class="service__tag">Atendimento</span>
+              <h3>Recepção</h3>
+              <p>Recepcionistas e hostess para credenciamento, lista de convidados e orientação.</p>
+            </div>
           </article>
           <article class="service reveal">
-            <div class="service__icon"><svg viewBox="0 0 24 24"><path d="M5 3h14l-7 9z"/><path d="M12 12v8M8 21h8"/></svg></div>
-            <h3>Bartenders</h3>
-            <p>Bar completo com drinks clássicos e autorais, do open bar ao bar de coquetéis.</p>
+            <div class="photo service__img"><img loading="lazy" src="https://images.unsplash.com/photo-1647776112336-72f4c30fafc1?auto=format&fit=crop&w=700&q=70" alt="Bartender preparando drink"></div>
+            <div class="service__body">
+              <span class="service__tag">Bar</span>
+              <h3>Bartenders</h3>
+              <p>Do open bar ao bar de coquetéis, com drinks clássicos e autorais.</p>
+            </div>
           </article>
           <article class="service reveal">
-            <div class="service__icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></div>
-            <h3>Produção</h3>
-            <p>Apoio de produção, bastidores, camarim e coordenação de equipes no dia.</p>
+            <div class="photo service__img"><img loading="lazy" src="https://images.unsplash.com/photo-1630050525402-06c617847d27?auto=format&fit=crop&w=700&q=70" alt="Equipe de produção no palco"></div>
+            <div class="service__body">
+              <span class="service__tag">Bastidores</span>
+              <h3>Produção</h3>
+              <p>Apoio de produção, camarim, bastidores e coordenação das equipes no dia.</p>
+            </div>
           </article>
           <article class="service reveal">
-            <div class="service__icon"><svg viewBox="0 0 24 24"><path d="M6 4h12v6a6 6 0 01-12 0z"/><path d="M18 6h2a2 2 0 010 4h-2M9 20h6M12 16v4"/></svg></div>
-            <h3>Copeiras</h3>
-            <p>Organização de copa, reposição de louças e apoio à cozinha e ao buffet.</p>
+            <div class="photo service__img"><img loading="lazy" src="https://images.unsplash.com/photo-1561593367-66c79c2294e6?auto=format&fit=crop&w=700&q=70" alt="Mesa posta para evento"></div>
+            <div class="service__body">
+              <span class="service__tag">Apoio</span>
+              <h3>Copeiras</h3>
+              <p>Organização da copa, reposição de louças e apoio à cozinha e ao buffet.</p>
+            </div>
           </article>
         </div>
-        <div class="center reveal"><a href="#orcamento" class="btn">Montar Minha Equipe</a></div>
+      </div>
+    </section>
+
+    <!-- EVENTOS (ABAS) -->
+    <section class="section section--dark" id="eventos">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow eyebrow--light">Para cada tipo de evento</p>
+          <h2>Veja a equipe que costuma ser indicada.</h2>
+        </div>
+
+        <div class="tabs reveal" role="tablist" aria-label="Tipos de evento">
+          <button role="tab" aria-selected="true" aria-controls="tab-shows" id="t-shows" class="tab active">Shows e festivais</button>
+          <button role="tab" aria-selected="false" aria-controls="tab-casamentos" id="t-casamentos" class="tab" tabindex="-1">Casamentos</button>
+          <button role="tab" aria-selected="false" aria-controls="tab-corporativo" id="t-corporativo" class="tab" tabindex="-1">Corporativo</button>
+          <button role="tab" aria-selected="false" aria-controls="tab-festas" id="t-festas" class="tab" tabindex="-1">Festas e formaturas</button>
+        </div>
+
+        <div class="panel active" role="tabpanel" id="tab-shows" aria-labelledby="t-shows">
+          <div class="photo panel__img"><img loading="lazy" src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=1000&q=70" alt="Show com público e luzes"></div>
+          <div class="panel__body">
+            <h3>Shows e festivais</h3>
+            <p>Grande público pede logística forte e muita segurança. Montamos a equipe da montagem do palco até a desmontagem.</p>
+            <ul class="chips"><li>Carregadores</li><li>Segurança</li><li>Limpeza</li><li>Produção</li><li>Bartenders</li></ul>
+            <a href="#orcamento" class="link-arrow" data-preset="Carregadores,Segurança,Limpeza,Produção,Bartenders" data-tipo="Show / Festival">Usar esta equipe no orçamento →</a>
+          </div>
+        </div>
+        <div class="panel" role="tabpanel" id="tab-casamentos" aria-labelledby="t-casamentos" hidden>
+          <div class="photo panel__img"><img loading="lazy" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1000&q=70" alt="Mesa de casamento com taças"></div>
+          <div class="panel__body">
+            <h3>Casamentos</h3>
+            <p>Atendimento impecável para os noivos e convidados, do coquetel de boas-vindas à última dança.</p>
+            <ul class="chips"><li>Garçons</li><li>Recepção</li><li>Bartenders</li><li>Copeiras</li><li>Limpeza</li></ul>
+            <a href="#orcamento" class="link-arrow" data-preset="Garçons,Recepção,Bartenders,Copeiras,Limpeza" data-tipo="Casamento">Usar esta equipe no orçamento →</a>
+          </div>
+        </div>
+        <div class="panel" role="tabpanel" id="tab-corporativo" aria-labelledby="t-corporativo" hidden>
+          <div class="photo panel__img"><img loading="lazy" src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1000&q=70" alt="Auditório de congresso corporativo"></div>
+          <div class="panel__body">
+            <h3>Eventos corporativos</h3>
+            <p>Congressos, feiras e convenções com credenciamento organizado, coffee break e controle de acesso.</p>
+            <ul class="chips"><li>Recepção</li><li>Segurança</li><li>Garçons</li><li>Copeiras</li><li>Carregadores</li></ul>
+            <a href="#orcamento" class="link-arrow" data-preset="Recepção,Segurança,Garçons,Copeiras,Carregadores" data-tipo="Evento Corporativo">Usar esta equipe no orçamento →</a>
+          </div>
+        </div>
+        <div class="panel" role="tabpanel" id="tab-festas" aria-labelledby="t-festas" hidden>
+          <div class="photo panel__img"><img loading="lazy" src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1000&q=70" alt="Festa com confetes"></div>
+          <div class="panel__body">
+            <h3>Festas e formaturas</h3>
+            <p>Animação garantida e estrutura funcionando: bar cheio, salão limpo e entrada sob controle.</p>
+            <ul class="chips"><li>Bartenders</li><li>Garçons</li><li>Segurança</li><li>Limpeza</li></ul>
+            <a href="#orcamento" class="link-arrow" data-preset="Bartenders,Garçons,Segurança,Limpeza" data-tipo="Festa / Aniversário">Usar esta equipe no orçamento →</a>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- DIFERENCIAIS -->
     <section class="section" id="diferenciais">
+      <div class="container why">
+        <div class="why__intro reveal">
+          <p class="eyebrow">Por que a Prime Staff</p>
+          <h2>Você cuida dos convidados. A gente cuida da equipe.</h2>
+          <p>Organizar um evento já dá trabalho demais. Com um único contato você resolve todo o staff, sem precisar falar com vários fornecedores.</p>
+          <a href="#orcamento" class="btn">Pedir orçamento</a>
+        </div>
+        <div class="why__grid">
+          <div class="feature reveal"><span class="feature__icon"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>Equipe treinada</h3><p>Profissionais selecionados e orientados para cada tipo de evento.</p></div>
+          <div class="feature reveal"><span class="feature__icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Pontualidade</h3><p>Equipe no local antes do horário combinado, sempre.</p></div>
+          <div class="feature reveal"><span class="feature__icon"><svg viewBox="0 0 24 24"><path d="M4 21v-2a4 4 0 014-4h8a4 4 0 014 4v2"/><circle cx="12" cy="7" r="4"/></svg></span><h3>Supervisor no local</h3><p>Uma pessoa responsável coordena a equipe e fala com você.</p></div>
+          <div class="feature reveal"><span class="feature__icon"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 11-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></span><h3>Reposição garantida</h3><p>Se alguém faltar, enviamos outro profissional na hora.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PACOTES -->
+    <section class="section section--soft" id="pacotes">
       <div class="container">
         <div class="section__head reveal">
-          <p class="kicker">Diferenciais</p>
-          <h2 class="title">Por que escolher a Prime Staff.</h2>
+          <p class="eyebrow">Pacotes</p>
+          <h2>Escolha um ponto de partida.</h2>
+          <p class="section__lead">Os pacotes são uma base. Todos podem ser ajustados para o seu evento.</p>
         </div>
-        <ol class="features">
-          <li class="reveal"><span>01</span><h3>Equipe treinada</h3><p>Profissionais selecionados, uniformizados e orientados para cada tipo de evento.</p></li>
-          <li class="reveal"><span>02</span><h3>Pontualidade</h3><p>Equipe no local antes do horário combinado, com supervisor responsável.</p></li>
-          <li class="reveal"><span>03</span><h3>Sob medida</h3><p>A quantidade certa de profissionais para o tamanho do seu evento.</p></li>
-          <li class="reveal"><span>04</span><h3>Resposta rápida</h3><p>Orçamento pelo WhatsApp, sem burocracia e sem demora.</p></li>
-          <li class="reveal"><span>05</span><h3>Tudo em um só lugar</h3><p>Um único contato para carregadores, limpeza, segurança, garçons e mais.</p></li>
-        </ol>
+        <div class="plans">
+          <article class="plan reveal">
+            <h3>Essencial</h3>
+            <p class="plan__desc">Para eventos menores que precisam do básico bem feito.</p>
+            <p class="plan__price">Sob consulta</p>
+            <ul>
+              <li>Garçons</li><li>Limpeza</li><li>Até 50 convidados</li>
+            </ul>
+            <a href="#orcamento" class="btn btn--outline btn--block" data-plan="Essencial">Quero este</a>
+          </article>
+          <article class="plan plan--featured reveal">
+            <span class="plan__badge">Mais pedido</span>
+            <h3>Completo</h3>
+            <p class="plan__desc">A equipe ideal para casamentos, festas e corporativos.</p>
+            <p class="plan__price">Sob consulta</p>
+            <ul>
+              <li>Garçons e copeiras</li><li>Recepção</li><li>Segurança</li><li>Limpeza</li><li>Supervisor dedicado</li>
+            </ul>
+            <a href="#orcamento" class="btn btn--block" data-plan="Completo">Quero este</a>
+          </article>
+          <article class="plan reveal">
+            <h3>Grandes eventos</h3>
+            <p class="plan__desc">Shows, festivais e feiras com grande público.</p>
+            <p class="plan__price">Sob consulta</p>
+            <ul>
+              <li>Carregadores</li><li>Segurança e controle de acesso</li><li>Produção e bastidores</li><li>Bar e limpeza</li><li>Coordenação geral</li>
+            </ul>
+            <a href="#orcamento" class="btn btn--outline btn--block" data-plan="Grandes eventos">Quero este</a>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- COMO FUNCIONA -->
-    <section class="section section--alt" id="como-funciona">
+    <section class="section" id="como-funciona">
       <div class="container">
         <div class="section__head reveal">
-          <p class="kicker">Como funciona</p>
-          <h2 class="title">Simples assim, em 3 passos.</h2>
+          <p class="eyebrow">Como funciona</p>
+          <h2>Do pedido ao evento em 4 passos.</h2>
         </div>
-        <div class="steps">
-          <div class="step reveal"><span class="step__n">1</span><h3>Fale com a gente</h3><p>Conte a data, o local, o tamanho do evento e os serviços que precisa.</p></div>
-          <div class="step reveal"><span class="step__n">2</span><h3>Montamos a equipe</h3><p>Selecionamos os profissionais certos para cada função e enviamos o orçamento.</p></div>
-          <div class="step reveal"><span class="step__n">3</span><h3>Você aproveita</h3><p>No dia, nossa equipe cuida de tudo enquanto você foca no que importa.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- GALERIA -->
-    <section class="section" id="galeria">
-      <div class="container">
-        <div class="section__head reveal">
-          <p class="kicker">Nosso trabalho</p>
-          <h2 class="title">Eventos com a nossa assinatura.</h2>
-        </div>
-        <div class="gallery">
-          <figure class="tile tile--a reveal"><figcaption><small>Shows</small>Grandes palcos</figcaption></figure>
-          <figure class="tile tile--b reveal"><figcaption><small>Casamentos</small>Recepção e salão</figcaption></figure>
-          <figure class="tile tile--c reveal"><figcaption><small>Corporativo</small>Congressos e palestras</figcaption></figure>
-          <figure class="tile tile--d reveal"><figcaption><small>Festas</small>Noites inesquecíveis</figcaption></figure>
-          <figure class="tile tile--e reveal"><figcaption><small>Feiras</small>Montagem de estandes</figcaption></figure>
-          <figure class="tile tile--f reveal"><figcaption><small>Gala</small>Salões e banquetes</figcaption></figure>
-        </div>
-        <p class="note">* Galeria de exemplo. Substitua pelas fotos reais dos eventos.</p>
+        <ol class="timeline">
+          <li class="reveal"><span>01</span><h3>Monte a equipe</h3><p>Escolha os serviços e a quantidade de profissionais no formulário.</p></li>
+          <li class="reveal"><span>02</span><h3>Receba o orçamento</h3><p>Respondemos pelo WhatsApp com a proposta para o seu evento.</p></li>
+          <li class="reveal"><span>03</span><h3>Confirme a data</h3><p>Reservamos a equipe e alinhamos horários, uniforme e funções.</p></li>
+          <li class="reveal"><span>04</span><h3>Aproveite o evento</h3><p>No dia, o supervisor coordena tudo enquanto você recebe os convidados.</p></li>
+        </ol>
       </div>
     </section>
 
     <!-- DEPOIMENTOS -->
-    <section class="section section--alt" id="depoimentos">
+    <section class="section section--dark" id="depoimentos">
       <div class="container">
         <div class="section__head reveal">
-          <p class="kicker">Depoimentos</p>
-          <h2 class="title">Quem contrata, recomenda.</h2>
+          <p class="eyebrow eyebrow--light">Depoimentos</p>
+          <h2>Quem contrata, recomenda.</h2>
         </div>
-        <div class="testimonials">
-          <blockquote class="reveal"><p>“Texto de exemplo: depoimento de um cliente sobre a equipe de garçons e recepção no casamento.”</p><cite>Nome do Cliente · Casamento</cite></blockquote>
-          <blockquote class="reveal"><p>“Texto de exemplo: depoimento sobre carregadores e segurança em um show.”</p><cite>Nome do Cliente · Produtora</cite></blockquote>
-          <blockquote class="reveal"><p>“Texto de exemplo: depoimento sobre a limpeza durante uma feira corporativa.”</p><cite>Nome do Cliente · Empresa</cite></blockquote>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA -->
-    <section class="cta">
-      <div class="container cta__inner reveal">
-        <div>
-          <p class="kicker">Vamos conversar</p>
-          <h2 class="title">Seu próximo evento merece a melhor equipe.</h2>
-        </div>
-        <div class="cta__btns">
-          <a href="#" class="btn btn--wa js-whatsapp" data-msg="Olá! Vim pelo site e gostaria de um orçamento.">Falar no WhatsApp</a>
-          <a href="#orcamento" class="btn btn--ghost">Preencher Orçamento</a>
+        <div class="slider reveal" id="slider">
+          <div class="slider__track">
+            <blockquote class="slide"><p>“Texto de exemplo: depoimento de um cliente sobre a equipe de garçons e recepção no casamento.”</p><cite><span class="avatar">A</span>Nome do Cliente<small>Casamento</small></cite></blockquote>
+            <blockquote class="slide"><p>“Texto de exemplo: depoimento sobre os carregadores e a segurança em um show com grande público.”</p><cite><span class="avatar">B</span>Nome do Cliente<small>Produtora de shows</small></cite></blockquote>
+            <blockquote class="slide"><p>“Texto de exemplo: depoimento sobre a limpeza e a recepção durante uma feira corporativa.”</p><cite><span class="avatar">C</span>Nome do Cliente<small>Evento corporativo</small></cite></blockquote>
+          </div>
+          <div class="slider__nav">
+            <button class="slider__btn" data-dir="-1" aria-label="Depoimento anterior"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+            <div class="slider__dots" role="tablist"></div>
+            <button class="slider__btn" data-dir="1" aria-label="Próximo depoimento"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- FAQ -->
     <section class="section" id="faq">
-      <div class="container container--narrow">
-        <div class="section__head reveal">
-          <p class="kicker">Perguntas frequentes</p>
-          <h2 class="title">Tire suas dúvidas.</h2>
+      <div class="container faq-wrap">
+        <div class="reveal">
+          <p class="eyebrow">Perguntas frequentes</p>
+          <h2>Tire suas dúvidas.</h2>
+          <p class="muted">Não achou sua pergunta? Chame a gente no WhatsApp.</p>
+          <a href="#" class="btn btn--outline js-whatsapp">Perguntar no WhatsApp</a>
         </div>
         <div class="faq">
-          <details class="reveal"><summary>Com quanto tempo de antecedência devo contratar?</summary><p>Quanto antes, melhor, principalmente em datas concorridas. Mas também atendemos pedidos de última hora, é só chamar no WhatsApp.</p></details>
+          <details class="reveal" open><summary>Com quanto tempo de antecedência devo contratar?</summary><p>Quanto antes, melhor, principalmente em datas concorridas. Mas também atendemos pedidos de última hora.</p></details>
           <details class="reveal"><summary>Posso contratar só um serviço?</summary><p>Sim. Você pode contratar apenas garçons, apenas limpeza ou montar a equipe completa.</p></details>
-          <details class="reveal"><summary>Os profissionais vão uniformizados?</summary><p>Sim. Toda a equipe vai uniformizada e com supervisor responsável no local.</p></details>
-          <details class="reveal"><summary>Quais cidades vocês atendem?</summary><p>Atendemos a capital e a região metropolitana, e eventos em outras cidades sob consulta.</p></details>
+          <details class="reveal"><summary>Os profissionais vão uniformizados?</summary><p>Sim. Toda a equipe vai uniformizada e com um supervisor responsável no local.</p></details>
+          <details class="reveal"><summary>E se algum profissional faltar?</summary><p>Temos equipe de reserva. Se alguém faltar, enviamos um substituto.</p></details>
+          <details class="reveal"><summary>Quais cidades vocês atendem?</summary><p>Atendemos a capital e a região metropolitana. Eventos em outras cidades sob consulta.</p></details>
           <details class="reveal"><summary>Como é calculado o valor?</summary><p>Depende do tipo de evento, duração, local e quantidade de profissionais. Envie os detalhes e respondemos rapidinho.</p></details>
         </div>
       </div>
     </section>
 
     <!-- ORÇAMENTO -->
-    <section class="section section--alt" id="orcamento">
+    <section class="section section--soft" id="orcamento">
       <div class="container quote">
         <div class="quote__info reveal">
-          <p class="kicker">Orçamento</p>
-          <h2 class="title">Vamos fazer o seu evento acontecer.</h2>
+          <p class="eyebrow">Orçamento</p>
+          <h2>Monte sua equipe agora.</h2>
+          <p class="muted">Escolha os serviços, ajuste a quantidade e envie. O pedido chega pronto no nosso WhatsApp.</p>
           <ul class="checks">
-            <li>Resposta rápida pelo WhatsApp</li>
+            <li>Resposta rápida</li>
+            <li>Sem compromisso</li>
             <li>Equipe sob medida</li>
-            <li>Profissionais treinados</li>
           </ul>
+          <div class="photo quote__img"><img loading="lazy" src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=800&q=70" alt="Convidados brindando em evento"></div>
         </div>
+
         <form class="form reveal" id="quoteForm" novalidate>
-          <div class="form__grid">
-            <label>Nome*<input type="text" name="nome" required autocomplete="name"></label>
-            <label>WhatsApp*<input type="tel" name="whatsapp" required autocomplete="tel" placeholder="(00) 00000-0000"></label>
-            <label>Tipo de evento*
-              <select name="tipo" required>
-                <option value="">Selecione</option>
-                <option>Show / Festival</option>
-                <option>Casamento</option>
-                <option>Festa / Aniversário</option>
-                <option>Evento Corporativo</option>
-                <option>Feira / Congresso</option>
-                <option>Formatura</option>
-                <option>Outro</option>
-              </select>
-            </label>
-            <label>Data*<input type="date" name="data" required></label>
-            <label>Cidade*<input type="text" name="cidade" required></label>
-            <label>Qtd. de profissionais<input type="number" name="qtd" min="1" placeholder="Ex.: 10"></label>
+          <div class="form__step">
+            <h3><span>1</span> Equipe</h3>
+            <div class="picker" id="picker">
+              <!-- preenchido pelo script.js -->
+            </div>
+            <p class="picker__total">Total: <strong id="totalPros">0</strong> profissionais</p>
           </div>
-          <fieldset class="form__services">
-            <legend>Serviços desejados</legend>
-            <label><input type="checkbox" name="servicos" value="Carregadores">Carregadores</label>
-            <label><input type="checkbox" name="servicos" value="Limpeza">Limpeza</label>
-            <label><input type="checkbox" name="servicos" value="Segurança">Segurança</label>
-            <label><input type="checkbox" name="servicos" value="Garçons">Garçons</label>
-            <label><input type="checkbox" name="servicos" value="Recepção">Recepção</label>
-            <label><input type="checkbox" name="servicos" value="Bartenders">Bartenders</label>
-            <label><input type="checkbox" name="servicos" value="Produção">Produção</label>
-            <label><input type="checkbox" name="servicos" value="Copeiras">Copeiras</label>
-          </fieldset>
-          <label class="full">Detalhes (opcional)<textarea name="detalhes" rows="3" placeholder="Horário, local, número de convidados..."></textarea></label>
-          <p class="form__error" id="formError" role="alert" hidden>Preencha os campos destacados para continuar.</p>
-          <button type="submit" class="btn btn--block">Quero um Orçamento</button>
+
+          <div class="form__step">
+            <h3><span>2</span> Evento</h3>
+            <div class="form__grid">
+              <label>Tipo de evento*
+                <select name="tipo" required>
+                  <option value="">Selecione</option>
+                  <option>Show / Festival</option>
+                  <option>Casamento</option>
+                  <option>Festa / Aniversário</option>
+                  <option>Evento Corporativo</option>
+                  <option>Feira / Congresso</option>
+                  <option>Formatura</option>
+                  <option>Outro</option>
+                </select>
+              </label>
+              <label>Data*<input type="date" name="data" required></label>
+              <label>Cidade*<input type="text" name="cidade" required placeholder="Ex.: São Paulo"></label>
+              <label>Nº de convidados<input type="number" name="convidados" min="1" placeholder="Ex.: 150"></label>
+            </div>
+          </div>
+
+          <div class="form__step">
+            <h3><span>3</span> Contato</h3>
+            <div class="form__grid">
+              <label>Nome*<input type="text" name="nome" required autocomplete="name"></label>
+              <label>WhatsApp*<input type="tel" name="whatsapp" required autocomplete="tel" placeholder="(00) 00000-0000" inputmode="tel"></label>
+            </div>
+            <label class="full">Detalhes (opcional)<textarea name="detalhes" rows="3" placeholder="Horário, local, pacote de interesse..."></textarea></label>
+          </div>
+
+          <p class="form__error" id="formError" role="alert" hidden>Preencha os campos destacados e escolha pelo menos um serviço.</p>
+          <button type="submit" class="btn btn--block btn--lg">Enviar pedido pelo WhatsApp</button>
         </form>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="final">
+      <div class="photo final__bg"><img loading="lazy" src="https://images.unsplash.com/photo-1563841930606-67e2bce48b78?auto=format&fit=crop&w=1600&q=60" alt=""></div>
+      <div class="container final__inner reveal">
+        <h2>Seu próximo evento merece a melhor equipe.</h2>
+        <div class="final__btns">
+          <a href="#orcamento" class="btn">Montar minha equipe</a>
+          <a href="#" class="btn btn--light js-whatsapp">Falar no WhatsApp</a>
+        </div>
       </div>
     </section>
   </main>
@@ -299,11 +427,11 @@
   <footer class="footer">
     <div class="container footer__grid">
       <div>
-        <a href="#topo" class="logo">
+        <a href="#topo" class="logo logo--light">
           <span class="logo__mark">P</span>
-          <span class="logo__text">Prime <strong>Staff</strong><small>Eventos</small></span>
+          <span class="logo__text">Prime Staff<small>Eventos</small></span>
         </a>
-        <p class="footer__tag">A equipe certa para o seu evento.</p>
+        <p class="footer__tag">Staff completo para shows, casamentos, festas e eventos corporativos.</p>
         <div class="social">
           <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
           <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v7h4v-7h3l1-4h-4V8z"/></svg></a>
@@ -311,13 +439,19 @@
         </div>
       </div>
       <div>
+        <h4>Serviços</h4>
+        <ul>
+          <li>Carregadores</li><li>Limpeza</li><li>Segurança</li><li>Garçons</li><li>Recepção</li><li>Bartenders</li>
+        </ul>
+      </div>
+      <div>
         <h4>Navegue</h4>
         <ul>
-          <li><a href="#sobre">Sobre nós</a></li>
           <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#eventos">Eventos</a></li>
+          <li><a href="#pacotes">Pacotes</a></li>
           <li><a href="#como-funciona">Como funciona</a></li>
-          <li><a href="#galeria">Galeria</a></li>
-          <li><a href="#faq">Perguntas frequentes</a></li>
+          <li><a href="#faq">Dúvidas</a></li>
           <li><a href="#orcamento">Orçamento</a></li>
         </ul>
       </div>
@@ -325,8 +459,9 @@
         <h4>Contato</h4>
         <ul>
           <li><a href="#" class="js-whatsapp">(11) 90000-0000</a></li>
-          <li>@primestaffeventos</li>
           <li>contato@primestaffeventos.com.br</li>
+          <li>@primestaffeventos</li>
+          <li>Seg a Dom · 8h às 22h</li>
         </ul>
       </div>
     </div>
@@ -338,8 +473,14 @@
     </div>
   </footer>
 
+  <!-- BARRA FIXA NO CELULAR -->
+  <div class="mobile-bar">
+    <a href="#orcamento" class="btn btn--sm">Montar equipe</a>
+    <a href="#" class="btn btn--sm btn--wa js-whatsapp">WhatsApp</a>
+  </div>
+
   <a href="#" class="wa-float js-whatsapp" aria-label="Falar no WhatsApp">
-    <svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-4-1z"/><path d="M9 9c0 3 3 6 6 6l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z" class="fill"/></svg>
+    <svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-4-1z"/></svg>
   </a>
 
   <div class="overlay" id="overlay" hidden>
